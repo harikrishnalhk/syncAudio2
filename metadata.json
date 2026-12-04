@@ -1,0 +1,6 @@
+{
+  "name": "SyncAudio",
+  "description": "Real-time local-network WebRTC audio broadcasting and multi-device synchronization for iOS, Android, and desktop browsers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
